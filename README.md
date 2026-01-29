@@ -29,8 +29,8 @@ It helps users track income and expenses with persistent storage.
 ---
 
 ## 🌐 Live Demo
-[(Enable GitHub Pages and paste link here)
-](https://md-sabeel.github.io/Expense-Tracker/)
+
+https://md-sabeel.github.io/Expense-Tracker/
 ---
 
 ## ⚙️ How to Run
